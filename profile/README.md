@@ -1,20 +1,22 @@
+ <p align="center">
+  <img src="https://raw.githubusercontent.com/RavenWo/.github/main/profile/assets/raven-works-banner.png" width="100%" alt="Raven Works"/>
+</p>
 
+<p align="center">
+  <strong>Independent software.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Independent software.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/RavenWo](https://github.com/RavenWo)">GitHub\</a> •
-&#x20; \<a href="[https://github.com/RavenWo?tab=repositories](https://github.com/RavenWo?tab=repositories)">Repositories\</a> •
-&#x20; \<a href="[https://github.com/RavenWo/raven](https://github.com/RavenWo/raven)">Raven\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/RavenWo">GitHub</a> ·
+  <a href="https://github.com/RavenWo?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/RavenWo/raven">Raven</a>
+</p>
 
 ---
 
-## About Raven Works
+## About
 
-Raven Works is an independent software organization focused on building applications, tools, and open-source projects.
+An independent software organization focused on building applications, tools, and open-source projects.
 
 We believe good software comes from curiosity, experimentation, and attention to detail. Our goal is to turn ideas into practical, well-crafted software that people enjoy using.
 
@@ -37,12 +39,12 @@ An unofficial customization client for Discord Phoenix, built to extend the expe
 
 ## What we work on
 
-| Area             | Focus                                    |
-| ---------------- | ---------------------------------------- |
-| Desktop software | Applications designed for everyday use   |
-| Developer tools  | Tools that improve development workflows |
-| Open source      | Projects shared with the community       |
-| Customization    | Extensible software and user experiences |
+| Area | Focus |
+|:---|:---|
+| Desktop software | Applications designed for everyday use |
+| Developer tools | Tools that improve development workflows |
+| Open source | Projects shared with the community |
+| Customization | Extensible software and user experiences |
 
 ## Our principles
 
@@ -65,4 +67,6 @@ Interested in what we're building?
 - Contribute to our open-source projects.
 - Follow our development as projects evolve.
 
-\<p align="center">   \<strong>RAVEN WORKS\</strong>\<br/>   \<sub>Built independently. Made to evolve.\</sub> \</p>
+<p align="center">
+  <sub>Built independently. Made to evolve.</sub>
+</p>
